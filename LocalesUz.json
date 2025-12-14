@@ -1,0 +1,145 @@
+{
+    "subNavbar": {
+        "menu": "Menyu",
+        "allProducts": "Izoh",
+        "allProductsSub": "To‘liq izohlar",
+        "lottery": "Modellar",
+        "lotterySub": "Yangi modellar ",
+        "new": "Yangi",
+        "newSub": "Har kuni",
+        "installment": "Rassrochka",
+        "phoneLabel": "Qo‘ng‘iroq qiling",
+        "lang": "Til",
+        "login": "kirish"
+    },
+    "infobar": {
+        "specialOffer": "Maxsus taklif",
+        "from": "dan",
+        "bestCars": "Eng yaxshi avtomobillar qulay narxlarda",
+        "shopNow": "Sotib olish",
+        "sell": "Sotish"
+    },
+    "sellCard": {
+        "pageTitle": "AION Elektron Mashinalar — Sotishni Boshlang",
+        "heroTitle": "AION Elektron Mashinalar Bilan",
+        "heroTitleHighlight": "Sotishni Boshlang",
+        "heroDesc": "AION — yangi avlod elektron mashinalari. Premium sifat, quvvat va ekologik xavfsizlik.",
+        "features": {
+            "distanceTitle": "450 km masofa",
+            "distanceDesc": "Bir quvvatlashda uzoq masofa.",
+            "warrantyTitle": "5 yillik kafolat",
+            "warrantyDesc": "Rasmiy servis xizmati.",
+            "qualityTitle": "Premium sifat",
+            "qualityDesc": "Sinovdan o'tgan.",
+            "ratingTitle": "Yuqori baho",
+            "ratingDesc": "Eng ishonchli brend."
+        },
+        "startSelling": "Sotishni Boshlash",
+        "premiumModels": "AION Premium Modellari",
+        "modelTitle": "AION S — Premium Sedan",
+        "modelDesc": "Elektr texnologiyalari va zamonaviy dizayn uyg‘unligi bilan yaratilgan.",
+        "modelFeatures": {
+            "rating": "4.9 yulduzli reyting",
+            "speed": "0–100 km/h: 6.7s",
+            "onlineService": "Online servis monitoring"
+        },
+        "galleryTitle": "AION Model Galereyasi",
+        "modalTitle": "Sotuvchi Ma'lumotlari",
+        "form": {
+            "fullName": "Ism Familiya",
+            "region": "Qayerdansiz? (Toshkent, Samarqand...)",
+            "carModel": "Mashinangiz modeli (AION S, AION Y...)",
+            "aboutYou": "O'zingiz haqingizda qisqacha",
+            "aboutCar": "Mashinangiz haqida",
+            "cancel": "Bekor qilish",
+            "submit": "Yuborish",
+            "sending": "Yuborilmoqda..."
+        },
+        "successMessage": "Ma'lumotlar muvaffaqiyatli yuborildi!",
+        "errorMessage": "Xatolik yuz berdi!"
+    },
+    "home": {
+        "popularModels": "Mashhur GAC Aion modellari",
+        "itemsAvailable": "{{count}} ta mavjud",
+        "discoverCollection": "Bizning kollektsiyamizni kashf eting"
+    },
+    "about": "AutoMarket – eng sifatli elektron avtomobillar. Eng yaxshi narxlar faqat bizda!",
+    "quickLinks": "Tezkor havolalar",
+    "links": {
+        "allProducts": "Barcha mahsulotlar",
+        "lottery": "O'yinlar",
+        "news": "Yangiliklar",
+        "installment": "Bo'lib to'lash"
+    },
+    "contact": "Kontaktlar",
+    "social": "Ijtimoiy tarmoqlar",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "products": {
+        "gotoProduct": "Mahsulotga o'tish",
+        "addedToCart": "Savatchaga qo‘shildi",
+        "addToCart": "Savatchaga qo‘shish",
+        "addedToFavorite": "Sevimlilarga qo‘shildi",
+        "removedFromFavorite": "Sevimlilardan olib tashlandi",
+        "toggleFavorite": "Sevimlilarga qo‘shish/olib tashlash",
+        "months": "oy"
+    },
+    "general": {
+        "models": "Modellar",
+        "filters": "Filtrlar",
+        "open_filters": "Filtrlarni ochish",
+        "found_products": "Topildi: {{count}} avtomobil",
+        "no_products_found": "Bu turkumda avtomobillar topilmadi"
+    },
+    "installment_page": {
+        "title": "Avtomobillar Rassrochka",
+        "meta_description": "AION V, AION Y, AION S, AION MAX avtomobillari uchun qulay rassrochka shartlari."
+    },
+    "categories": {
+        "all": "Barcha Modellar",
+        "AION V": "AION V",
+        "AION Y": "AION Y",
+        "AION S": "AION S",
+        "AION MAX": "AION MAX",
+        "new": "Yangi kelganlar"
+    },
+    "hero": {
+        "heroHeading": " Gac Aion elektron ",
+        "heroSub": "Ijro, hashamat va innovatsiya mukammal uyg‘unligi.",
+        "heroButton": "Batafsil kashf eting",
+        "scrollText": "Pastga"
+    },
+    "brake": {
+        "brakeTitle": "Tormoz tizimi",
+        "brakeSubtitle": "Xavfsizlik va nazoratning yangi standartlari",
+        "frontBrake": "Old tormozlar",
+        "frontBrakeValue": "Ventilyatsiyali disk",
+        "rearBrake": "Orqa tormozlar",
+        "rearBrakeValue": "Disk tormozlar",
+        "abs": "ABS tizimi",
+        "absValue": "Avtomatik bloklanishga qarshi",
+        "ebd": "EBD",
+        "ebdValue": "Elektron kuch taqsimoti",
+        "esp": "ESP",
+        "espValue": "Elektronik barqarorlik dasturi",
+        "brakeAssist": "Brake Assist",
+        "brakeAssistValue": "Tormozlashda yordam",
+        "batteryTitle": "Batareya va quvvat",
+        "batterySubtitle": "Zamonaviy energiya saqlash texnologiyasi",
+        "batteryType": "Batareya turi",
+        "batteryTypeDesc": "Lithium Iron Phosphate - xavfsiz va uzoq muddatli",
+        "power": "Quvvat",
+        "powerDesc": "204 ot kuchi teng quvvat",
+        "interiorTitle": "Ichki holat",
+        "interiorSubtitle": "Zamonaviy dizayn va qulaylik",
+        "digitalPanel": "Digital Panel",
+        "digitalPanelDesc": "Rangdor raqamli asboblar paneli",
+        "sensorScreen": "Sensor ekran",
+        "sensorScreenDesc": "Katta markaziy multimediya ekrani",
+        "climate": "Iqlim nazorati",
+        "climateValue": "Avtomatik",
+        "climateDesc": "Ikki zonali iqlim tizimi",
+        "panorama": "Panorama tom",
+        "panoramaValue": "Elektr",
+        "panoramaDesc": "Elektr pardali panoramik shisha"
+    }
+}

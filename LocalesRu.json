@@ -1,0 +1,145 @@
+{
+    "subNavbar": {
+        "menu": "Меню",
+        "allProducts": "Коментарие",
+        "allProductsSub": "Полный коментарии",
+        "lottery": "Модели",
+        "lotterySub": "Новые модели",
+        "new": "Новинки",
+        "newSub": "Каждый день",
+        "installment": "Рассрочка",
+        "phoneLabel": "Звоните",
+        "lang": "Язык",
+        "login": "вход"
+    },
+    "infobar": {
+        "specialOffer": "Специальное предложение",
+        "from": "от",
+        "bestCars": "Лучшие автомобили по выгодной цене",
+        "shopNow": "Купить сейчас",
+        "sell": "Продавайте"
+    },
+    "sellCard": {
+        "pageTitle": "AION Электромобили — Начать Продажу",
+        "heroTitle": "Начните с AION Электромобилей",
+        "heroTitleHighlight": "Продажу",
+        "heroDesc": "AION — электромобили нового поколения. Премиум качество, мощность и экологическая безопасность.",
+        "features": {
+            "distanceTitle": "450 км пробега",
+            "distanceDesc": "Дальность на одной зарядке.",
+            "warrantyTitle": "5 лет гарантии",
+            "warrantyDesc": "Официальное сервисное обслуживание.",
+            "qualityTitle": "Премиум качество",
+            "qualityDesc": "Пройдено тестирование.",
+            "ratingTitle": "Высокий рейтинг",
+            "ratingDesc": "Самый надежный бренд."
+        },
+        "startSelling": "Начать Продажу",
+        "premiumModels": "Премиум Модели AION",
+        "modelTitle": "AION S — Премиум Седан",
+        "modelDesc": "Создан с использованием электро-технологий и современного дизайна.",
+        "modelFeatures": {
+            "rating": "Рейтинг 4.9 звезды",
+            "speed": "0–100 км/ч: 6.7с",
+            "onlineService": "Онлайн мониторинг сервиса"
+        },
+        "galleryTitle": "Галерея Моделей AION",
+        "modalTitle": "Информация о Продавце",
+        "form": {
+            "fullName": "ФИО",
+            "region": "Откуда вы? (Ташкент, Самарканд...)",
+            "carModel": "Модель автомобиля (AION S, AION Y...)",
+            "aboutYou": "Коротко о себе",
+            "aboutCar": "О вашем автомобиле",
+            "cancel": "Отмена",
+            "submit": "Отправить",
+            "sending": "Отправка..."
+        },
+        "successMessage": "Данные успешно отправлены!",
+        "errorMessage": "Произошла ошибка!"
+    },
+    "home": {
+        "popularModels": "Популярные модели GAC Aion",
+        "itemsAvailable": "Доступно {{count}} штук",
+        "discoverCollection": "Откройте нашу коллекцию"
+    },
+    "about": "AutoMarket – Электронные автомобили высшего качества. Лучшие цены только у нас!",
+    "quickLinks": "Быстрые ссылки",
+    "links": {
+        "allProducts": "Все товары",
+        "lottery": "Розыгрыши",
+        "news": "Новинки",
+        "installment": "Рассрочка"
+    },
+    "contact": "Контакты",
+    "social": "Мы в социальных сетях",
+    "rights": "Все права защищены.",
+    "products": {
+        "gotoProduct": "Перейти к товару",
+        "addedToCart": "Добавлено в корзину",
+        "addToCart": "В корзину",
+        "addedToFavorite": "Добавлено в избранное",
+        "removedFromFavorite": "Удалено из избранного",
+        "toggleFavorite": "Добавить/удалить из избранного",
+        "months": "мес"
+    },
+    "general": {
+        "models": "Модели",
+        "filters": "Фильтры",
+        "open_filters": "Открыть фильтры",
+        "found_products": "Найдено: {{count}} автомобилей",
+        "no_products_found": "В этой категории товары не найдены"
+    },
+    "installment_page": {
+        "title": "Автомобили в рассрочку",
+        "meta_description": "Удобная рассрочка на автомобили AION V, AION Y, AION S, AION MAX и другие продукты."
+    },
+    "categories": {
+        "all": "Все модели",
+        "AION V": "AION V",
+        "AION Y": "AION Y",
+        "AION S": "AION S",
+        "AION MAX": "AION MAX",
+        "new": "Новинки"
+    },
+    "hero": {
+        "heroHeading": "GAC Aion электромобилей",
+        "heroSub": "Идеальное сочетание производительности, роскоши и инноваций.",
+        "heroButton": "Узнать больше",
+        "scrollText": "Прокрутка"
+    },
+    "brake": {
+        "brakeTitle": "Тормозная система",
+        "brakeSubtitle": "Новый стандарт безопасности и контроля",
+        "frontBrake": "Передние тормоза",
+        "frontBrakeValue": "Вентилируемый диск",
+        "rearBrake": "Задние тормоза",
+        "rearBrakeValue": "Дисковые тормоза",
+        "abs": "ABS",
+        "absValue": "Против блокировки колес",
+        "ebd": "EBD",
+        "ebdValue": "Электронное распределение силы",
+        "esp": "ESP",
+        "espValue": "Электронная система стабилизации",
+        "brakeAssist": "Brake Assist",
+        "brakeAssistValue": "Помощь при торможении",
+        "batteryTitle": "Батарея и мощность",
+        "batterySubtitle": "Современная технология хранения энергии",
+        "batteryType": "Тип батареи",
+        "batteryTypeDesc": "Литий-железо-фосфат - безопасная и долговечная",
+        "power": "Мощность",
+        "powerDesc": "Эквивалент 204 л.с.",
+        "interiorTitle": "Интерьер",
+        "interiorSubtitle": "Современный дизайн и комфорт",
+        "digitalPanel": "Цифровая панель",
+        "digitalPanelDesc": "Цветная цифровая панель приборов",
+        "sensorScreen": "Сенсорный экран",
+        "sensorScreenDesc": "Большой мультимедийный экран",
+        "climate": "Климат-контроль",
+        "climateValue": "Автоматический",
+        "climateDesc": "Двухзонная система климата",
+        "panorama": "Панорамная крыша",
+        "panoramaValue": "Электрическая",
+        "panoramaDesc": "Электрическая панорамная шторка"
+    }
+}
